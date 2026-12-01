@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "E-Ticaret Lab",
+    "slug": "eticaret-lab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "eticaretlab",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ],
+    "android": {
+      "package": "com.eticaret.lab"
+    },
+    "ios": {
+      "bundleIdentifier": "com.eticaret.lab"
+    }
+  }
+}

@@ -47,13 +47,13 @@ eticaret-lab/
 
 ## Kurulum
 
-Projeyi bilgisayarınıza indirdikten sonra proje klasöründe terminal açın ve aşağıdaki komutları çalıştırın:
+Projeyi bilgisayarınıza indirdikten sonra proje klasöründe terminal açın ve aşağıdaki komutu çalıştırın:
 
 ```bash
 npm install
 ```
 
-Gerekli paketleri yükledikten sonra uygulamayı başlatın:
+Gerekli paketler yüklendikten sonra uygulamayı başlatın:
 
 ```bash
 npx expo start
@@ -63,7 +63,7 @@ Uygulamayı telefon üzerinden çalıştırmak için Expo Go kullanılabilir.
 
 ## API
 
-Ürün verileri DummyJSON API üzerinden alınmaktadır.
+Ürün verileri DummyJSON API üzerinden alınmaktadır:
 
 https://dummyjson.com/products
 
